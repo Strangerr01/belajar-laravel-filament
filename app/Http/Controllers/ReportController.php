@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 use App\Exports\MahasiswaExport;
+use App\Models\Mahasiswa;
 use Maatwebsite\Excel\Facades\Excel;
 use Barryvdh\DomPDF\Facade\Pdf;
 
