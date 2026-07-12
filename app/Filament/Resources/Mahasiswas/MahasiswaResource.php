@@ -18,7 +18,7 @@ class MahasiswaResource extends Resource
     protected static ?string $model = Mahasiswa::class;
 
     protected static string|BackedEnum|null $navigationIcon =
-    'heroicon-o-user';
+        'heroicon-o-user';
 
     public static function form(Schema $schema): Schema
     {

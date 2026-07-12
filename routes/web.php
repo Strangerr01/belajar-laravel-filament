@@ -1,8 +1,9 @@
 <?php
 
 use App\Http\Controllers\ProfileController;
+use App\Http\Controllers\ReportController;
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\GoogleController; 
+use App\Http\Controllers\GoogleController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -21,4 +22,11 @@ Route::middleware('auth')->group(function () {
 Route::get('/auth/google', [GoogleController::class, 'redirect']);
 Route::get('/auth/google/callback', [GoogleController::class, 'callback']);
 
-require __DIR__.'/auth.php';
+Route::get('/report/mahasiswa/excel',
+    [ReportController::class, 'mahasiswaExcel']
+);
+
+Route::get('/report/mahasiswa/pdf',
+    [ReportController::class, 'mahasiswaPdf']
+);
+require __DIR__ . '/auth.php';
