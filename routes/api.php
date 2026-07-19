@@ -1,0 +1,9 @@
+<?php
+
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\Api\MahasiswaController;
+
+Route::apiResource('mahasiswa', MahasiswaController::class); 
+
+// Endpoint otomatis: GET, POST, PUT, DELETE untuk /api/mahasiswa
